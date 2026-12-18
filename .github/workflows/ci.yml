@@ -8,7 +8,7 @@ on:
 
 jobs:
   ci:
-    uses: bare-swift/bare-swift/.github/workflows/package-ci.yml@claude/project-thread-2cnhfg
+    uses: bare-swift/bare-swift/.github/workflows/package-ci.yml@main
     with:
       # The 122 KiB static `Dictionary.bytes` literal triggers a
       # ThreadSanitizer BUS during one-time initialization (large-array
