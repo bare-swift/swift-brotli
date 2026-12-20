@@ -1,13 +1,13 @@
 {
-  "originHash" : "4b5deb1b735d0fac2d6ae7f2e6f8c36f20e89e4d7b14e36cb0622c2fc56ec760",
+  "originHash" : "eaad0d0bad174a44c3ab0722a78e1c54a58352afd224176c83eda698a7017b0e",
   "pins" : [
     {
       "identity" : "swift-bytes",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/bare-swift/swift-bytes.git",
       "state" : {
-        "revision" : "834782ef43eb133a1d2834853e2f323efb425202",
-        "version" : "0.1.0"
+        "revision" : "67e05208ae7978a22481bb6a778b0a6003487803",
+        "version" : "1.0.0"
       }
     },
     {
