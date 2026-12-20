@@ -2,6 +2,9 @@
 // Copyright (c) 2026 The bare-swift Project Authors.
 
 /// Errors thrown by ``Brotli/decode(_:)`` and ``Brotli/compress(_:quality:)``.
+///
+/// This enum is not frozen: a later minor release may add cases. Include a
+/// `default:` case when you `switch` over it.
 public enum BrotliError: Error, Equatable, Sendable {
     /// Decoder ran out of bytes mid-stream.
     case truncated
