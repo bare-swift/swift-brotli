@@ -10,6 +10,7 @@ jobs:
   ci:
     uses: bare-swift/bare-swift/.github/workflows/package-ci.yml@main
     with:
+      check-api-stability: true
       # The 122 KiB static `Dictionary.bytes` literal triggers a
       # ThreadSanitizer BUS during one-time initialization (large-array
       # static init is a known TSan false positive). The dictionary is

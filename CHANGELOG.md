@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+## [1.0.0] — 2026-12-20
+
+First stable release under the bare-swift stability policy (docs/stability.md). The public API is unchanged from the last 0.x release.
+
+### Changed
+- `BrotliError` is documented as non-frozen: later minor releases may add cases, so `switch` statements over it should include a `default:` case.
+- CI now checks API stability against the latest tag on every pull request.
+
 ## [0.7.0] — 2026-12-20
 
 ### Changed
