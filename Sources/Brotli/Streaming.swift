@@ -157,6 +157,15 @@ extension Brotli.Streaming {
             self.state = .open
         }
 
+        /// A decoder that refuses to produce more than `maxOutput` bytes, instead of
+        /// ``Brotli/defaultOutputCap``. Exceeding it throws ``BrotliError/outputTooLarge``
+        /// from ``finish()``.
+        public init(maxOutput: Int) {
+            self.inflater = StreamingDecoder(outputCap: Swift.max(0, maxOutput))
+            self.pendingError = nil
+            self.state = .open
+        }
+
         /// Feed a chunk of compressed input. The state-machine
         /// `StreamingDecoder` consumes as much as buffered input allows
         /// and pauses cleanly at an atomic-read checkpoint when more

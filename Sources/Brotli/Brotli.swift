@@ -44,6 +44,14 @@ public enum Brotli: Sendable {
         try Decoder.decode(bytes, outputCap: defaultOutputCap)
     }
 
+    /// Decode a complete brotli stream, refusing to produce more than `maxOutput` bytes.
+    ///
+    /// ``decode(_:)`` applies ``defaultOutputCap``; use this for a tighter limit, such as an
+    /// HTTP client's response-size limit. Exceeding it throws ``BrotliError/outputTooLarge``.
+    public static func decode(_ bytes: Bytes, maxOutput: Int) throws(BrotliError) -> Bytes {
+        try Decoder.decode(bytes, outputCap: Swift.max(0, maxOutput))
+    }
+
     /// Compress bytes to a brotli stream.
     ///
     /// `quality` accepts the RFC 7932 0..11 range. v0.2 implements the
