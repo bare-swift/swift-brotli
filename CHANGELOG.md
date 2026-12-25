@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.1.0] — 2026-12-25
 
 ### Added
 - `Brotli.decode(_:maxOutput:)` and `Brotli.Streaming.Decoder(maxOutput:)`: decode with a limit other than `Brotli.defaultOutputCap` (64 MiB), such as an HTTP client's response-size limit (RFC-0056 D10). Exceeding it throws `BrotliError.outputTooLarge`. Additive: `decode(_:)` and `Streaming.Decoder()` are unchanged.

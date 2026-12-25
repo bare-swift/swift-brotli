@@ -9,7 +9,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem.
 Add to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-brotli.git", from: "1.0.0")
+.package(url: "https://github.com/bare-swift/swift-brotli.git", from: "1.1.0")
 ```
 
 Then depend on the `Brotli` product:
