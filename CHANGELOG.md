@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- `Brotli.decode(_:maxOutput:)` and `Brotli.Streaming.Decoder(maxOutput:)`: decode with a limit other than `Brotli.defaultOutputCap` (64 MiB), such as an HTTP client's response-size limit (RFC-0056 D10). Exceeding it throws `BrotliError.outputTooLarge`. Additive: `decode(_:)` and `Streaming.Decoder()` are unchanged.
+
 ## [1.0.0] — 2026-12-20
 
 First stable release under the bare-swift stability policy (docs/stability.md). The public API is unchanged from the last 0.x release.
